@@ -328,6 +328,32 @@
     .acc-body-inner{padding-left:4px;}
     .nav-links{display:none;}
   }
+
+  /* AI WORKFLOW */
+  .aiw-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:38px 38px 34px;box-shadow:var(--shadow-sm);}
+  .aiw-kicker{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;}
+  .aiw-card h3{font-family:var(--serif);font-weight:600;font-size:1.5rem;color:var(--navy-900);margin:10px 0 5px;}
+  .aiw-stack{color:var(--muted);font-size:.88rem;letter-spacing:.02em;}
+  .aiw-metrics{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0 30px;}
+  .aiw-metric{background:var(--accent-soft);border-radius:14px;padding:22px 24px;}
+  .aiw-m-label{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--navy-700);font-weight:500;margin-bottom:12px;}
+  .aiw-flow{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;}
+  .aiw-before{font-family:var(--display);font-size:1.05rem;color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(94,111,128,.5);}
+  .aiw-arrow{color:var(--gold);font-size:1.05rem;}
+  .aiw-after{font-family:var(--display);font-weight:600;font-size:2.1rem;color:var(--accent);line-height:1;}
+  .aiw-after small{font-size:.95rem;font-weight:500;margin-left:2px;}
+  .aiw-block{margin-bottom:20px;}
+  .aiw-b-label{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:600;font-size:.8rem;letter-spacing:.1em;color:var(--navy-800);margin-bottom:6px;}
+  .aiw-b-label::before{content:"";width:14px;height:2px;background:var(--accent);display:inline-block;}
+  .aiw-block p{color:var(--ink);font-size:1rem;}
+  .aiw-block p strong{font-weight:500;color:var(--navy-800);}
+  .aiw-transfer{margin-top:26px;padding:22px 24px;border-left:3px solid var(--gold);background:var(--bg-soft);border-radius:0 12px 12px 0;}
+  .aiw-t-label{display:block;font-family:var(--sans);font-weight:600;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;}
+  .aiw-transfer p{color:var(--navy-800);font-size:1rem;}
+  @media (max-width:860px){
+    .aiw-metrics{grid-template-columns:1fr;}
+    .aiw-card{padding:28px 22px;}
+  }
 </style>
 </head>
 <body>
@@ -341,6 +367,7 @@
       <a href="#strength">Strengths</a>
       <a href="#experience">Experience</a>
       <a href="#cases">Client Wins</a>
+      <a href="#ai-workflow">AI Workflow</a>
       <a href="#contact" class="nav-cta">Contact</a>
     </div>
     <a class="lang-pill" href="index.html">🌐 中文</a>
@@ -555,6 +582,56 @@
         </span>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<!-- ===== AI WORKFLOW ===== -->
+<section class="block" id="ai-workflow">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">AI Sales Workflow</span>
+      <h2>Scaling sales with AI</h2>
+      <p>I'm not an engineer — I'm a salesperson who uses AI as a weapon. I built automation into my own sales process to change how efficiently I prospect.</p>
+    </div>
+    <div class="aiw-card reveal d1">
+      <div class="aiw-kicker">Case 01</div>
+      <h3>Automated Cold-Outreach List Builder</h3>
+      <div class="aiw-stack">Python scraping × free online sources × auto-tagging</div>
+      <div class="aiw-metrics">
+        <div class="aiw-metric">
+          <div class="aiw-m-label">List build time</div>
+          <div class="aiw-flow">
+            <span class="aiw-before">3 hrs / week</span>
+            <span class="aiw-arrow">→</span>
+            <span class="aiw-after">25<small>min</small></span>
+          </div>
+        </div>
+        <div class="aiw-metric">
+          <div class="aiw-m-label">Prospects per week</div>
+          <div class="aiw-flow">
+            <span class="aiw-before">~30</span>
+            <span class="aiw-arrow">→</span>
+            <span class="aiw-after">200<small>+</small></span>
+          </div>
+        </div>
+      </div>
+      <div class="aiw-block">
+        <span class="aiw-b-label">Context</span>
+        <p>Cold outreach is one of my main sources of closed deals. Building and cleaning prospect lists by hand ate hours every week and squeezed the time I could actually spend reaching clients.</p>
+      </div>
+      <div class="aiw-block">
+        <span class="aiw-b-label">What I built</span>
+        <p>With AI, I built a scraper that pulls prospects from <strong>free public online sources</strong> and <strong>auto-classifies and tags</strong> them by industry and fit — handing the most time-consuming groundwork to the system.</p>
+      </div>
+      <div class="aiw-block">
+        <span class="aiw-b-label">Result</span>
+        <p>List prep dropped from 3 hours a week to 25 minutes, and weekly prospect volume grew roughly 6×. The time saved went straight back into what actually closes deals — <strong>reaching clients and pitching</strong>.</p>
+      </div>
+      <div class="aiw-transfer">
+        <span class="aiw-t-label">Transferable to</span>
+        <p>The same approach can point at manufacturing: auto-aggregating capacity-expansion filings, public tenders, and production-line hiring signals into a target-account radar — shortening ramp-up time in an unfamiliar industry.</p>
+      </div>
     </div>
   </div>
 </section>

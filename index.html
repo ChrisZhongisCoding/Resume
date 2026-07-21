@@ -329,6 +329,32 @@
     .acc-body-inner{padding-left:4px;}
     .nav-links{display:none;}
   }
+
+  /* AI WORKFLOW */
+  .aiw-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:38px 38px 34px;box-shadow:var(--shadow-sm);}
+  .aiw-kicker{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;}
+  .aiw-card h3{font-family:var(--serif);font-weight:600;font-size:1.5rem;color:var(--navy-900);margin:10px 0 5px;}
+  .aiw-stack{color:var(--muted);font-size:.88rem;letter-spacing:.02em;}
+  .aiw-metrics{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0 30px;}
+  .aiw-metric{background:var(--accent-soft);border-radius:14px;padding:22px 24px;}
+  .aiw-m-label{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--navy-700);font-weight:500;margin-bottom:12px;}
+  .aiw-flow{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;}
+  .aiw-before{font-family:var(--display);font-size:1.05rem;color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(94,111,128,.5);}
+  .aiw-arrow{color:var(--gold);font-size:1.05rem;}
+  .aiw-after{font-family:var(--display);font-weight:600;font-size:2.1rem;color:var(--accent);line-height:1;}
+  .aiw-after small{font-size:.95rem;font-weight:500;margin-left:2px;}
+  .aiw-block{margin-bottom:20px;}
+  .aiw-b-label{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:600;font-size:.8rem;letter-spacing:.1em;color:var(--navy-800);margin-bottom:6px;}
+  .aiw-b-label::before{content:"";width:14px;height:2px;background:var(--accent);display:inline-block;}
+  .aiw-block p{color:var(--ink);font-size:1rem;}
+  .aiw-block p strong{font-weight:500;color:var(--navy-800);}
+  .aiw-transfer{margin-top:26px;padding:22px 24px;border-left:3px solid var(--gold);background:var(--bg-soft);border-radius:0 12px 12px 0;}
+  .aiw-t-label{display:block;font-family:var(--sans);font-weight:600;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;}
+  .aiw-transfer p{color:var(--navy-800);font-size:1rem;}
+  @media (max-width:860px){
+    .aiw-metrics{grid-template-columns:1fr;}
+    .aiw-card{padding:28px 22px;}
+  }
 </style>
 </head>
 <body>
@@ -342,6 +368,7 @@
       <a href="#strength">核心戰力</a>
       <a href="#experience">工作經歷</a>
       <a href="#cases">客戶案例</a>
+      <a href="#ai-workflow">AI 工作流</a>
       <a href="#contact" class="nav-cta">聯絡我</a>
     </div>
     <a class="lang-pill" href="en.html">🌐 EN</a>
@@ -557,6 +584,56 @@
         </span>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<!-- ===== AI WORKFLOW ===== -->
+<section class="block" id="ai-workflow">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">AI Sales Workflow</span>
+      <h2>用 AI 放大業務戰力</h2>
+      <p>我不是工程師，而是把 AI 當武器的業務。我為自己的銷售流程建了自動化工具，直接改變開發效率。</p>
+    </div>
+    <div class="aiw-card reveal d1">
+      <div class="aiw-kicker">Case 01</div>
+      <h3>陌生開發名單自動化系統</h3>
+      <div class="aiw-stack">Python 爬蟲 × 免費線上資源 × 自動分類</div>
+      <div class="aiw-metrics">
+        <div class="aiw-metric">
+          <div class="aiw-m-label">名單產出時間</div>
+          <div class="aiw-flow">
+            <span class="aiw-before">每週 3 小時</span>
+            <span class="aiw-arrow">→</span>
+            <span class="aiw-after">25<small>分鐘</small></span>
+          </div>
+        </div>
+        <div class="aiw-metric">
+          <div class="aiw-m-label">每週可開發名單量</div>
+          <div class="aiw-flow">
+            <span class="aiw-before">約 30 筆</span>
+            <span class="aiw-arrow">→</span>
+            <span class="aiw-after">200<small>+ 筆</small></span>
+          </div>
+        </div>
+      </div>
+      <div class="aiw-block">
+        <span class="aiw-b-label">業務情境</span>
+        <p>陌生開發是我主要的成交來源之一。過去每週要手動蒐集、整理潛在客戶名單，耗時又不穩定，壓縮了實際接觸客戶的時間。</p>
+      </div>
+      <div class="aiw-block">
+        <span class="aiw-b-label">我做了什麼</span>
+        <p>我用 AI 協助，建了一套自動抓取工具：整合<strong>免費的公開線上資源</strong>蒐集名單，並依產業與條件<strong>自動分類、標記</strong>，把最耗時的前置作業交給系統。</p>
+      </div>
+      <div class="aiw-block">
+        <span class="aiw-b-label">成果</span>
+        <p>名單前置作業從每週 3 小時壓到 25 分鐘，每週可開發名單量成長約 6 倍。省下的時間全部回到真正產生成交的動作——<strong>接觸客戶與提案</strong>。</p>
+      </div>
+      <div class="aiw-transfer">
+        <span class="aiw-t-label">可遷移性</span>
+        <p>同一套方法可轉向製造業客戶開發：自動彙整擴廠公告、招標標案、產線徵才等採購訊號，建立目標廠商雷達，縮短業務進入陌生產業的暖機時間。</p>
+      </div>
     </div>
   </div>
 </section>
